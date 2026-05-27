@@ -1,0 +1,1 @@
+torchrun --standalone --nproc_per_node=1 train_single.py --bop_path ~/BOP_ROOT --dataset_name lmo --training_data_folder train_90 --val_folder val_10 --obj_name ape --batch_size 2 --gpu_ids 0
